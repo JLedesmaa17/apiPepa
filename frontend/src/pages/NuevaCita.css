@@ -1,0 +1,65 @@
+.nueva-cita-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.cita-form {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.form-section {
+  margin-bottom: 30px;
+}
+
+.form-section h3 {
+  margin-bottom: 20px;
+  color: var(--text-primary);
+  font-size: 20px;
+}
+
+.tramite-info {
+  background: var(--light-bg);
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.tramite-info h4 {
+  margin-bottom: 15px;
+  color: var(--text-primary);
+}
+
+.info-card p {
+  margin: 10px 0;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.info-card strong {
+  color: var(--text-primary);
+}
+
+.form-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-end;
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .cita-form {
+    padding: 25px 20px;
+  }
+  
+  .form-actions {
+    flex-direction: column-reverse;
+  }
+  
+  .form-actions .btn {
+    width: 100%;
+  }
+}
